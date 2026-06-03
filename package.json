@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node server/dev.js",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && node server/dev.js",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint",
     "server:api": "node server/api.js",
     "server:worker": "node server/worker.js"
